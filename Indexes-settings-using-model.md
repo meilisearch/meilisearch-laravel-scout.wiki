@@ -119,7 +119,7 @@ Here is the list of all available settings:
 - updateAttributesForFaceting
 - updateRankingRules
 - updateDistinctAttribute
-- updateSearchableAttributes
+- updateDisplayedAttributes
 - updateSearchableAttributes
 
 More information on how to configure your settings [Meilisearch Settings](https://docs.meilisearch.com/guides/advanced_guides/settings.html)
