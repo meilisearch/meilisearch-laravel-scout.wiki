@@ -81,7 +81,7 @@ class ScoutSync extends Command
 
     private function updateSettings($model): void
     {
-        $index = $this->client->getIndex($model->searchableAs());
+        $index = $this->client->index($model->searchableAs());
         collect($model->meilisearchSettings)->each(
             function ($value, $key) use ($index) {
                 $status = $index->{$key}($value);
@@ -107,7 +107,8 @@ Then in your model you can add a new class property with the configuration
         'updateSynonyms' => [
             'movie' => ['video'],
             'video' => ['movie'],
-        ]
+        ],
+        'searchableAttributes' => ['title']
     ];
 ```
 
