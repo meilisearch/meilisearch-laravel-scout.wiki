@@ -108,7 +108,7 @@ Then in your model you can add a new class property with the configuration
             'movie' => ['video'],
             'video' => ['movie'],
         ],
-        'searchableAttributes' => ['title']
+        'updateSearchableAttributes' => ['title']
     ];
 ```
 
