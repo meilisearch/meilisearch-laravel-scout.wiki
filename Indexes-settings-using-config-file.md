@@ -42,7 +42,7 @@ class ScoutSync extends Command
         $settings = collect(config('meilisearch.settings'));
         $settings->each(function ($config, $class) use ($client) {
             $model = new $class;
-            $index = $client->getIndex($model->searchableAs());
+            $index = $client->index($model->searchableAs());
 
             collect($config)->each(function ($value, $key) use ($index) {
                 $status = $index->{$key}($value);
@@ -71,7 +71,8 @@ return [
             'updateSynonyms' => [
                 'movie' => ['video'],
                 'video' => ['movie'],
-            ]
+            ],
+            'searchableAttributes': ['director']
         ]
     ]
 ];
