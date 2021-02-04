@@ -88,4 +88,4 @@ Here is the list of all available settings:
 - updateDisplayedAttributes
 - updateSearchableAttributes
 
-More information on how to configure your settings [Meilisearch Settings](https://docs.meilisearch.com/guides/advanced_guides/settings.html)
+More information on how to configure your settings [Meilisearch Settings](https://docs.meilisearch.com/reference/features/settings.html)
